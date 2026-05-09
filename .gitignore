@@ -86,3 +86,21 @@ Assets/TextMesh Pro.meta
 !*.lib
 /.vs/
 .DS_Store
+
+# Local AI/MCP/Codex workspace state and visual probes
+/.agents/
+/.claude/
+/.codex/
+/.vscode/
+/.tmp_*
+/.tmp-*
+/GeneratedAssets/
+Unity-FirstHand.slnx
+
+# MCP plugin runtime config (contains user's Bearer token — never commit)
+/.mcp.json
+
+# Local manifest backups created during MCP setup workarounds
+/Packages/*.backup-*
+/Packages/manifest.before-speedfix.json
+/Logs/
